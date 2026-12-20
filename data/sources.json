@@ -1,0 +1,20 @@
+[
+  {
+    "code": "SL.GDP.PCAP.EM.KD",
+    "file": "data/raw/SL.GDP.PCAP.EM.KD.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SL.GDP.PCAP.EM.KD?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "71e36db4bc2083ad6be6890e5a434438ea7f64999052f692cd3d4e5e73743cfd",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SL.EMP.VULN.ZS",
+    "file": "data/raw/SL.EMP.VULN.ZS.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SL.EMP.VULN.ZS?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "df7463dac874540308d8d051013c370433582edef0bfbc01835b60186cf50d48",
+    "licence": "CC BY 4.0"
+  }
+]
